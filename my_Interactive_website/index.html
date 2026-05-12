@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Spoonful of Truth</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!--hero-->
+<section id="hero">
+  <div id="hero-bowls">
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+    <div class="hero-bowl"></div>
+  </div>
+  <h1 id="hero-title">Sp<span>oo</span>nful<br>of Truth</h1>
+  <p id="hero-sub">What's really in your bowl?</p>
+</section>
+
+<!--intro-->
+<section id="intro" class="fade-in">
+  <p class="section-label">The Gap Between Perception & Reality</p>
+  <h2 class="section-title">Your breakfast choice might not be what you think it is.</h2>
+  <p class="section-body">Bright colors, cartoon mascots, and bold health claims dominate cereal marketing. But behind the packaging of these cereals lies a different reality such as hidden sugars, low fiber, and misleading nutritional facts. Scroll to uncover what's really in your bowl.</p>
+</section>
+
+<!--that shelf like thing that I wanted, but it don't look like one-->
+<section id="shelf-section">
+  <p class="section-label fade-in">The Cereal Aisle</p>
+  <h2 class="section-title fade-in">Pick one a cereal box and hover to reveal the real details.</h2>
+  <p class="section-body fade-in">Take a moment to inspect the cereals you depend on each morning. Hover over a box to reveal the truth behind the nutrition label.</p>
+
+  <div id="shelf-container" class="fade-in">
+    <div class="shelf-row" id="shelf-row-1"></div>
+    <div class="shelf-row" id="shelf-row-2"></div>
+    <div class="shelf-row" id="shelf-row-3"></div>
+  </div>
+</section>
+
+<section id="sugar-section">
+  <p class="section-label">Sugar Rankings</p>
+  <h2 class="section-title fade-in">Top 20 Cereals by Sugar Content</h2>
+  <p class="section-body fade-in">Each bar represents grams of sugar per serving and comes to life as you scroll.</p>
+  <div id="bar-chart" class="fade-in"></div>
+</section>
+
+<section id="bubble-section">
+  <p class="section-label fade-in">Sugar in the Bowl</p>
+  <h2 class="section-title fade-in">How much sugar fits in one serving?</h2>
+  <p class="section-body fade-in">Each circle represents one serving. The bigger and redder the circle, the more sugar it contains. Hover to see the details.</p>
+  <div id="bubble-grid" class="fade-in"></div>
+</section>
+
+
+<section id="insight-section">
+  <p class="section-label">Key Takeaways</p>
+  <h2 class="section-title">What the data reveals</h2>
+  <p class="section-body" style="color:#aaa">Across 77 cereals with complete nutrition data, the patterns are clear.</p>
+  <div class="insight-cards">
+    <div class="insight-card">
+      <div class="card-icon">🍬</div>
+      <div class="card-stat" id="stat-avg-sugar">—</div>
+      <div class="card-desc">Average grams of sugar per serving across all cereals in the dataset.</div>
+    </div>
+    <div class="insight-card">
+      <div class="card-icon">⭐</div>
+      <div class="card-stat" id="stat-high-sugar-rating">—</div>
+      <div class="card-desc">Average consumer rating for high-sugar cereals (≥10g sugar per serving).</div>
+    </div>
+    <div class="insight-card">
+      <div class="card-icon">🌾</div>
+      <div class="card-stat" id="stat-low-sugar-rating">—</div>
+      <div class="card-desc">Average consumer rating for low-sugar cereals (&lt;5g sugar per serving).</div>
+    </div>
+    <div class="insight-card">
+      <div class="card-icon">📦</div>
+      <div class="card-stat" id="stat-most-sugar-name">—</div>
+      <div class="card-desc">The cereal with the most sugar per serving in the entire dataset.</div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Data: 80 Cereals Dataset — Kaggle &nbsp;|&nbsp; INST462 Project — Spoonful of Truth
+</footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
